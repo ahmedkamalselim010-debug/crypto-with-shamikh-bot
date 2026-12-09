@@ -1,8 +1,5 @@
 {
   "news_seen": [
-    "https://www.coindesk.com/markets/2026/11/19/anthropic-opens-for-trade-at-usd11-50-up-34-from-ipo-price",
-    "https://www.coindesk.com/markets/2026/11/20/here-s-what-s-crashing-gold-and-likely-weighing-on-bitcoin-too",
-    "https://www.coindesk.com/markets/2026/11/20/crypto-traders-have-anthropic-trading-below-its-first-nasdaq-close-on-hyperliquid",
     "https://www.coindesk.com/markets/2026/11/20/this-bitcoin-miner-sold-267-btc-to-clear-usd22-million-debt-it-still-may-not-survive",
     "https://www.coindesk.com/markets/2026/11/20/bitcoin-plunges-below-usd59-000-as-rush-to-cash-puts-new-bear-market-lows-back-in-play",
     "https://www.coindesk.com/markets/2026/11/20/former-point72-head-of-proprietary-research-says-ai-could-turn-data-into-a-new-asset-class-for-wall-street",
@@ -99,9 +96,12 @@
     "https://www.coindesk.com/policy/2026/12/07/too-early-for-supreme-court-intervention-kalshi-says-citing-cftc-rulemakings",
     "https://www.coindesk.com/policy/2026/12/08/u-s-finalizes-401-k-rule-allowing-crypto-in-retirement-plans-even-as-market-slides",
     "https://www.coindesk.com/markets/2026/12/08/microsoft-warns-ai-could-crack-encryption-ahead-of-quantum-computers-seeks-new-laws",
-    "https://www.coindesk.com/policy/2026/12/08/u-s-sec-proposes-framework-for-broker-dealers-handling-non-security-tokenized-assets"
+    "https://www.coindesk.com/policy/2026/12/08/u-s-sec-proposes-framework-for-broker-dealers-handling-non-security-tokenized-assets",
+    "https://www.coindesk.com/markets/2026/12/09/bitcoin-implied-volatility-retreats-from-a-panic-spike-to-170",
+    "https://www.coindesk.com/markets/2026/12/09/fed-is-about-to-make-a-big-mistake-experts-say-bitcoin-tops-usd48-000",
+    "https://www.coindesk.com/tech/2026/12/09/xrp-ledger-catches-a-flaw-that-could-have-charged-borrowers-twice-before-lending-launch"
   ],
   "initialized": true,
   "market_last_signature": "BTCUSDT:ميل صاعد، دون تقاطع جديد|ETHUSDT:ميل هابط، دون تقاطع جديد",
-  "market_last_sent_at": "2026-12-08T18:04:08.655002+00:00"
+  "market_last_sent_at": "2026-12-09T10:59:47.589690+00:00"
 }

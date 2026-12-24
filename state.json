@@ -1,6 +1,5 @@
 {
   "news_seen": [
-    "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years",
     "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
     "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says",
     "https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings",
@@ -99,9 +98,10 @@
     "https://www.coindesk.com/markets/2026/12/23/bitcoin-traders-cling-to-hedges-down-to-usd35-000-as-usd10-6-billion-expiry-nears",
     "https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers",
     "https://www.coindesk.com/tech/2026/12/23/ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth-stakers",
-    "https://www.coindesk.com/policy/2026/12/22/u-s-seizes-48-domains-tied-to-crypto-linked-ponzi-scheme-po-wealth-sharing-vantapeak"
+    "https://www.coindesk.com/policy/2026/12/22/u-s-seizes-48-domains-tied-to-crypto-linked-ponzi-scheme-po-wealth-sharing-vantapeak",
+    "https://www.coindesk.com/markets/2026/12/24/sol-strategies-has-sold-35-of-its-solana-tokens-since-september-to-keep-its-lenders-paid"
   ],
   "initialized": true,
   "market_last_signature": "BTCUSDT:ميل صاعد، دون تقاطع جديد|ETHUSDT:ميل صاعد، دون تقاطع جديد",
-  "market_last_sent_at": "2026-12-23T22:47:11.126423+00:00"
+  "market_last_sent_at": "2026-12-24T05:50:01.209278+00:00"
 }

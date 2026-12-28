@@ -1,8 +1,5 @@
 {
   "news_seen": [
-    "https://www.coindesk.com/policy/2026/12/07/too-early-for-supreme-court-intervention-kalshi-says-citing-cftc-rulemakings",
-    "https://www.coindesk.com/policy/2026/12/08/u-s-finalizes-401-k-rule-allowing-crypto-in-retirement-plans-even-as-market-slides",
-    "https://www.coindesk.com/markets/2026/12/08/microsoft-warns-ai-could-crack-encryption-ahead-of-quantum-computers-seeks-new-laws",
     "https://www.coindesk.com/policy/2026/12/08/u-s-sec-proposes-framework-for-broker-dealers-handling-non-security-tokenized-assets",
     "https://www.coindesk.com/markets/2026/12/09/bitcoin-implied-volatility-retreats-from-a-panic-spike-to-170",
     "https://www.coindesk.com/markets/2026/12/09/fed-is-about-to-make-a-big-mistake-experts-say-bitcoin-tops-usd48-000",
@@ -99,9 +96,12 @@
     "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds",
     "https://www.coindesk.com/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines",
     "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce",
-    "https://www.coindesk.com/policy/2026/12/27/how-to-talk-to-journalists-state-of-crypto"
+    "https://www.coindesk.com/policy/2026/12/27/how-to-talk-to-journalists-state-of-crypto",
+    "https://www.coindesk.com/markets/2026/12/28/it-s-almost-2027-and-xrp-bulls-still-haven-t-solved-the-2017-problem",
+    "https://www.coindesk.com/markets/2026/12/28/bitcoin-mining-difficulty-heads-for-its-first-annual-decline-since-its-2009-launch",
+    "https://www.coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs"
   ],
   "initialized": true,
-  "market_last_signature": "BTCUSDT:ميل صاعد، دون تقاطع جديد|ETHUSDT:ميل صاعد، دون تقاطع جديد",
-  "market_last_sent_at": "2026-12-27T22:03:10.812321+00:00"
+  "market_last_signature": "BTCUSDT:ميل هابط، دون تقاطع جديد|ETHUSDT:ميل صاعد، دون تقاطع جديد",
+  "market_last_sent_at": "2026-12-28T05:56:10.589540+00:00"
 }

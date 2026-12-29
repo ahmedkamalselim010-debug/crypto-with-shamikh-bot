@@ -1,7 +1,5 @@
 {
   "news_seen": [
-    "https://www.coindesk.com/tech/2026/12/09/xrp-ledger-catches-a-flaw-that-could-have-charged-borrowers-twice-before-lending-launch",
-    "https://www.coindesk.com/markets/2026/12/09/uk-s-nscale-pauses-construction-on-usd45-billion-anthropic-data-center-sending-risk-markets-lower",
     "https://www.coindesk.com/policy/2026/12/09/some-u-s-house-democrats-think-there-s-still-a-place-for-next-version-of-clarity-act",
     "https://www.coindesk.com/policy/2026/12/09/ai-threat-isn-t-immediate-but-companies-and-networks-should-be-moving-to-pqc-compliance-cisa-official-says",
     "https://www.coindesk.com/policy/2026/12/10/wave-of-u-s-rules-coming-for-crypto-prediction-markets-in-2027-despite-legislative-gap",
@@ -99,9 +97,11 @@
     "https://www.coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs",
     "https://www.coindesk.com/markets/2026/12/28/lido-moves-usd400-million-in-ether-after-contractor-breach-cuts-staking-returns",
     "https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity",
-    "https://www.coindesk.com/markets/2026/12/28/u-s-attacks-cuba-bitcoin-and-gold-drop"
+    "https://www.coindesk.com/markets/2026/12/28/u-s-attacks-cuba-bitcoin-and-gold-drop",
+    "https://www.coindesk.com/tokenization/2026/12/28/crypto-tokenized-assets-could-be-coming-to-a-brokerage-account-near-you-under-sec-proposal",
+    "https://www.coindesk.com/markets/2026/12/28/trump-names-america-s-most-dangerous-enemy-and-it-s-the-same-one-early-bitcoiners-fought"
   ],
   "initialized": true,
   "market_last_signature": "BTCUSDT:ميل هابط، دون تقاطع جديد|ETHUSDT:ميل هابط، دون تقاطع جديد",
-  "market_last_sent_at": "2026-12-28T16:15:59.446187+00:00"
+  "market_last_sent_at": "2026-12-29T01:43:57.606052+00:00"
 }
